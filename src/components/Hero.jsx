@@ -1,5 +1,4 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, ChevronDown } from 'lucide-react';
 import './Hero.css';
 
 export default function Hero() {
@@ -23,9 +22,9 @@ export default function Hero() {
             </p>
             <div className="hero__actions">
               <button className="btn btn--primary">
-                Shop Components <ArrowRight size={20} className="btn__icon" />
+                Shop Components
               </button>
-              <button className="btn btn--secondary">
+              <button className="btn btn--primary">
                 Explore Categories
               </button>
             </div>
@@ -52,15 +51,6 @@ export default function Hero() {
             </div>
           </motion.div>
         </div>
-      </div>
-      
-      <div className="hero__scroll-indicator">
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
-        >
-          <ChevronDown size={32} />
-        </motion.div>
       </div>
     </section>
   );
